@@ -1,0 +1,16 @@
+# Unity generated files and build outputs
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.slnx
+*.unitypackage
+*.app/
+.DS_Store
+.vscode/
+.idea/
